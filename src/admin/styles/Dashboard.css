@@ -1,0 +1,176 @@
+.dashboard {
+  max-width: 100%;
+  zoom: 0.85;
+}
+
+.dashboard-header {
+  margin-bottom: 1rem;
+}
+
+.dashboard-header h2 {
+  color: #8b5a5a;
+  font-size: 1.5rem;
+  margin-bottom: 0.3rem;
+  font-weight: 600;
+}
+
+.dashboard-header p {
+  color: #a67c7c;
+  font-size: 1.1rem;
+}
+
+.kpi-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.kpi-card {
+  background: white;
+  padding: 1.2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.kpi-card:hover {
+  transform: translateY(-4px);
+}
+
+.kpi-icon {
+  font-size: 2.5rem;
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #f4e6e1, #e8d5d0);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.kpi-content h3 {
+  font-size: 1.4rem;
+  color: #8b5a5a;
+  margin: 0 0 0.3rem 0;
+  font-weight: 600;
+}
+
+.kpi-content p {
+  color: #a67c7c;
+  margin: 0;
+  font-weight: 500;
+}
+
+.dashboard-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1rem;
+}
+
+.chart-card, .orders-card {
+  background: white;
+  padding: 1.2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.chart-card h3, .orders-card h3 {
+  color: #8b5a5a;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+.chart-placeholder {
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 0.5rem 0;
+}
+
+.chart-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.5rem;
+  height: 140px;
+  margin-bottom: 0.5rem;
+}
+
+.bar {
+  flex: 1;
+  background: linear-gradient(to top, #d4a574, #e8d5d0);
+  border-radius: 8px 8px 0 0;
+  min-height: 20px;
+}
+
+.chart-labels {
+  display: flex;
+  justify-content: space-between;
+  color: #a67c7c;
+  font-size: 0.9rem;
+}
+
+.orders-table {
+  overflow-x: auto;
+}
+
+.orders-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.orders-table th {
+  text-align: left;
+  padding: 1rem 0.5rem;
+  color: #8b5a5a;
+  font-weight: 600;
+  border-bottom: 2px solid #f4e6e1;
+}
+
+.orders-table td {
+  padding: 1rem 0.5rem;
+  border-bottom: 1px solid #f4e6e1;
+  color: #6b4444;
+}
+
+.status {
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status.delivered {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status.shipped {
+  background: #cce7ff;
+  color: #004085;
+}
+
+.status.pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.status.processing {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+@media (max-width: 768px) {
+  .dashboard-content {
+    grid-template-columns: 1fr;
+  }
+  
+  .kpi-cards {
+    grid-template-columns: 1fr;
+  }
+}

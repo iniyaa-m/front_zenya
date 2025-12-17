@@ -1,0 +1,83 @@
+@import './AdminPages.css';
+
+.categories-page {
+  max-width: 1400px;
+}
+
+.categories-section,
+.brands-section {
+  margin-bottom: 3rem;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.section-header h3 {
+  color: #8b5a5a;
+  font-size: 1.5rem;
+  margin: 0;
+  font-weight: 600;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.category-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-4px);
+}
+
+.category-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.category-header h4 {
+  color: #8b5a5a;
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.category-stats {
+  color: #a67c7c;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+.category-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.brands-table {
+  overflow-x: auto;
+}
+
+.brand-logo {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, #f4e6e1, #e8d5d0);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
